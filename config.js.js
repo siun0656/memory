@@ -6,32 +6,16 @@
    ※ 웹용 Firebase 설정값은 비밀번호가 아니라 '어느 프로젝트에 연결할지'를 알려 주는 주소입니다.
      실제 보호는 firestore.rules / storage.rules 보안 규칙이 맡습니다. (서비스 계정 키·비밀키는 절대 넣지 마세요) */
 window.KM_FIREBASE_CONFIG = {
- apiKey: "// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
-
-// Your web app's Firebase configuration
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
-const firebaseConfig = {
   apiKey: "AIzaSyCOik_HwUVaaIfYVwA07gF6SgmMFu-ikNs",
   authDomain: "memory-e2367.firebaseapp.com",
   projectId: "memory-e2367",
   storageBucket: "memory-e2367.firebasestorage.app",
   messagingSenderId: "448235815122",
-  appId: "1:448235815122:web:fb4daa11ae4e619eadad0b",
+  appId: "1:448235815122:web:fb4daa11ae4e619eadad0b"
   measurementId: "G-03MNLW6LB7"
 };
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);",
-  authDomain: "....firebaseapp.com",
-  projectId: "memory-museum",
-  storageBucket: "....firebasestorage.app",
-  messagingSenderId: "...",
-  appId: "..."
+window.KM_PHOTO_STORE = "firestore";   // ← "storage"를 "firestore"로 바꾸기
 };
 
 /* 사진 저장 위치
